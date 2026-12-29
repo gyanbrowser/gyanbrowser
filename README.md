@@ -16,10 +16,10 @@ Building ultra-lightweight Android apps, creator tools, and fast web utilities �
 
 ### 🚀 Featured Projects
 
+- 📺 **[Gyan Browser (@gyanbrowseryt)](https://youtube.com/@gyanbrowseryt)** — Smart TV, Android/Google TV, Fire TV Stick, and tech tutorials on YouTube & [Blog](https://gyanbrowser.blogspot.com).
 - 🚗 **[GB Car Launcher](https://github.com/gyanbrowser/car-launcher)** — Ultra-lightweight native Android Car Launcher built with pure Java & XML (zero external libraries) for 1280×720 aftermarket Android car stereos.
 - 📊 **[SubCounts.com](https://subcounts.com)** — Real-time YouTube live subscriber counter, channel analytics, and free creator tools.
 - 🌐 **[WebInfo.live](https://webinfo.live)** — Instant website valuation, DNS/IP lookup, and technical SEO diagnostic platform.
-- 📺 **[Gyan Browser (@gyanbrowseryt)](https://youtube.com/@gyanbrowseryt)** — Smart TV, Android/Google TV, Fire TV Stick, and tech tutorials on YouTube & [Blog](https://gyanbrowser.blogspot.com).
 
 ---
 
@@ -37,5 +37,4 @@ Building ultra-lightweight Android apps, creator tools, and fast web utilities �
 
 ### 📫 Connect With Me
 - **YouTube:** [youtube.com/@gyanbrowseryt](https://youtube.com/@gyanbrowseryt)
-- **Websites:** [subcounts.com](https://subcounts.com) • [webinfo.live](https://webinfo.live) • [gyanbrowser.blogspot.com](https://gyanbrowser.blogspot.com)
-- **LinkedIn:** [Saleem Khan](https://www.linkedin.com/in/saleem-khan-741889455/)
+- **Websites:** [subcounts.com](https://subcounts.com) • [webinfo.live](https://webinfo.live) • [gyanbrowser.blogspot
