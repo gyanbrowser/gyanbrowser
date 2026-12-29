@@ -17,7 +17,7 @@ Building ultra-lightweight Android apps, creator tools, and fast web utilities �
 ### 🚀 Featured Projects
 
 - 📺 **[Gyan Browser (@gyanbrowseryt)](https://youtube.com/@gyanbrowseryt)** — Smart TV, Android/Google TV, Fire TV Stick, and tech tutorials on YouTube & [Blog](https://gyanbrowser.blogspot.com).
-- 🚗 **[GB Car Launcher](https://github.com/gyanbrowser/car-launcher)** — Ultra-lightweight native Android Car Launcher built with pure Java & XML (zero external libraries) for 1280×720 aftermarket Android car stereos.
+- 🚗 **[GB Car Launcher](https://github.com/gyanbrowser/android-car-launcher)** — Ultra-lightweight native Android Car Launcher built with pure Java & XML (zero external libraries) for 1280×720 aftermarket Android car stereos.
 - 📊 **[SubCounts.com](https://subcounts.com)** — Real-time YouTube live subscriber counter, channel analytics, and free creator tools.
 - 🌐 **[WebInfo.live](https://webinfo.live)** — Instant website valuation, DNS/IP lookup, and technical SEO diagnostic platform.
 
