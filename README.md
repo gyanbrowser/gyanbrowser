@@ -37,4 +37,5 @@ Building ultra-lightweight Android apps, creator tools, and fast web utilities �
 
 ### 📫 Connect With Me
 - **YouTube:** [youtube.com/@gyanbrowseryt](https://youtube.com/@gyanbrowseryt)
-- **Websites:** [subcounts.com](https://subcounts.com) • [webinfo.live](https://webinfo.live) • [gyanbrowser.blogspot
+- **Websites:** [subcounts.com](https://subcounts.com) • [webinfo.live](https://webinfo.live) • [gyanbrowser.blogspot.com](https://gyanbrowser.blogspot.com)
+- **LinkedIn:** [Saleem Khan](https://www.linkedin.com/in/saleem-khan-741889455/)
